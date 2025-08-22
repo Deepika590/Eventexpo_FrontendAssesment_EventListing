@@ -1,12 +1,28 @@
-# React + Vite
+# Event Booking Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Description
+This is a responsive web application for browsing and booking event services (DJs, Photographers, Caterers).
 
-Currently, two official plugins are available:
+## Features
+- Service listing with filters (category, price, rating, search)
+- Service detail modal with image gallery and reviews
+- Multi-step booking form (date, guests, contact)
+- Responsive design (mobile-first)
+- State management using React Context API
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
+- React.js with hooks
+- Vite
+- CSS for styling
+- Mock API calls with loading states
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## How to Run Locally
+1. Clone the repository:
+git clone https://github.com/Deepika590/Eventexpo_FrontendAssesment_EventListing.git
+2. Navigate to project folder:
+cd Booking_App
+3. Install dependencies:
+npm install
+4. Start the development server:
+npm run dev
+5. Open browser at `http://localhost:5173/`
